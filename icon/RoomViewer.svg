@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" shape-rendering="crispEdges">
+  <defs>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="184" ry="184"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1640"/><stop offset="0.6" stop-color="#3a2a6e"/><stop offset="1" stop-color="#6a3f7c"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#sky)"/>
+    <!-- stars, on a 32 px grid -->
+    <g fill="#f3ecff">
+      <rect x="228" y="196" width="16" height="16"/><rect x="420" y="164" width="16" height="16"/>
+      <rect x="612" y="228" width="16" height="16"/><rect x="772" y="180" width="16" height="16"/>
+      <rect x="356" y="340" width="16" height="16"/><rect x="836" y="324" width="16" height="16"/>
+      <rect x="164" y="356" width="16" height="16"/>
+    </g>
+    <!-- moon -->
+    <rect x="660" y="340" width="64" height="64" fill="#f7e7a6"/>
+    <!-- far hills -->
+    <path d="M100 612h96v-32h96v-32h128v32h96v32h128v-32h96v-32h96v32h88v200H100z" fill="#241c4d"/>
+    <!-- house -->
+    <path d="M292 516h32v-32h32v-32h32v-32h32v-32h32v-32h64v32h32v32h32v32h32v32h32v32h32v32H260v-32z" fill="#7b4a56"/>
+    <rect x="292" y="548" width="408" height="192" fill="#4c5a8c"/>
+    <rect x="292" y="548" width="408" height="16" fill="#35406b"/>
+    <!-- lit door and window -->
+    <rect x="356" y="612" width="96" height="128" fill="#ffc861"/>
+    <rect x="372" y="628" width="64" height="112" fill="#ffe7a8"/>
+    <rect x="532" y="612" width="112" height="80" fill="#ffc861"/>
+    <rect x="580" y="612" width="16" height="80" fill="#4c5a8c"/><rect x="532" y="644" width="112" height="16" fill="#4c5a8c"/>
+    <!-- ground -->
+    <rect x="100" y="740" width="824" height="32" fill="#2c6a55"/>
+    <rect x="100" y="772" width="824" height="152" fill="#2a2440"/>
+    <rect x="356" y="772" width="96" height="48" fill="#5a4a66"/>
+  </g>
+  <!-- capture frame -->
+  <g fill="none" stroke="#f4c86a" stroke-width="28" stroke-linecap="square" shape-rendering="geometricPrecision">
+    <path d="M228 372v-80h96M700 292h96v80M796 692v80h-96M324 772h-96v-80"/>
+  </g>
+</svg>
